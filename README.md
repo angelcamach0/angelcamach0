@@ -20,7 +20,11 @@
 
 ## ⚡ About Me
 I build and secure systems with a cloud-first mindset—**identity**, **hardening**, and **practical defense**.
-I’m also interested in **neural/AI technologies** and how they intersect with real infrastructure.
+I’m also interested in **neural/AI technologies** and how they intersect with real infrastructure. 
+
+I like taking initiative and building real things. I enjoy taking on different challenges and learning how to stay committed to something difficult, even without full understanding, while remaining focused on my goals and not giving up. I know I still have much to learn, and because I acknowledge that, I strive to deepen my understanding. I’m not afraid to sound inexperienced; I value thinking strategically, calculating carefully, and being measured in my approach. I develop new skills that allow me to create, ask better questions, and achieve results through persistence.
+
+I’m hardworking and do my best with what is at my disposal. I consider myself creative and ingenious, and I aspire toward continuous self-growth. I enjoy understanding complex systems and problems, learning new tools, and building my own solutions to address them. I am steadily persistent and devoted to my career as a Computer Scientist, and I welcome collaboration, idea sharing, and learning from others. I’m open to discussing any questions or topics related to my Git repository—feel free to reach out.
 
 - 🔭 Current build: **BioZero** (security + bioinformatics lab/project)
 - 🧠 Learning: cloud security architecture patterns + defensive engineering
