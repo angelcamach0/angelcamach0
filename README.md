@@ -33,9 +33,8 @@ I’m hardworking and do my best with what is at my disposal. I consider myself 
 ---
 
 ## 🧱 Tech Stack
-**Languages:** Java • C/C++ • Python • JavaScript  
-**Platforms:** Linux/Unix • RHEL  
-**Other:** HTML • Microsoft Excel
+**Languages:** Java • C/C++ • Python • JavaScript • Scripting and more! 
+**Platforms:** PopOS! COSMIC • Linux/Unix • RHEL • Proxmox 
 
 <p>
   <img src="https://img.shields.io/badge/OS-RHEL%209-black?style=flat-square" />
