@@ -1,0 +1,25 @@
+name: Update Codex token activity
+
+on:
+  schedule:
+    - cron: "17 */12 * * *" # Every 12 hours at minute 17 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    # Optional: if your token is stored in "production" environment secrets
+    # environment: production
+    steps:
+      - uses: actions/checkout@v4
+      - uses: jiayuqi7813/codex-token-activity@8f938d9c8b7cc400654994a40d3ee9f2561bfcc0
+        with:
+          codex-token: ${{ secrets.CODEX_BEARER_TOKEN }}
+          output: assets/codex-token-activity.svg
+      - uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          commit_message: "Update Codex token activity"
+          file_pattern: assets/codex-token-activity.svg
