@@ -74,6 +74,10 @@ I’m hardworking and do my best with what is at my disposal. I consider myself 
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=angelcamach0&theme=redical" />
 </p>
 
+### Codex Token Activity (snapshot)
+
+<p align="center"><img src="codex-token-activity-overlay.svg" alt="Combined Codex token activity snapshot" /></p>p>
+
 ---
 
 ## 🤝 Connect
