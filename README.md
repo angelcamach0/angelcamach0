@@ -68,15 +68,16 @@ I’m hardworking and do my best with what is at my disposal. I consider myself 
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=angelcamach0&layout=compact&theme=radical" />
 </p>
 
-![GitHub Streak](https://streak-stats.vercel.app/?user=angelcamach0&theme=radical)
-
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=angelcamach0&theme=redical" />
+  <img src="https://streak-stats.demolab.com/?user=angelcamach0&theme=radical" alt="GitHub Streak" />
 </p>
+
 
 ### Codex Token Activity (snapshot)
 
-![Combined Codex token activity snapshot](codex-token-activity-overlay.svg)
+<p align="center">
+  <img src="codex-token-activity-overlay.svg" alt="Combined Codex token activity snapshot" />
+</p>
 
 ---
 
