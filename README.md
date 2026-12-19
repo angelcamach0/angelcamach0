@@ -78,3 +78,7 @@ I’m hardworking and do my best with what is at my disposal. I consider myself 
 
 ## 🤝 Connect
 If you’re into cloud security, building labs, or AI—let’s connect.
+
+## Codex Token Activity
+
+![Codex Token Activity](./assets/codex-token-activity.svg)
