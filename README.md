@@ -76,7 +76,7 @@ I’m hardworking and do my best with what is at my disposal. I consider myself 
 
 ### Codex Token Activity (snapshot)
 
-<p align="center"><img src="codex-token-activity-overlay.svg" alt="Combined Codex token activity snapshot" /></p>p>
+![Combined Codex token activity snapshot](codex-token-activity-overlay.svg)
 
 ---
 
